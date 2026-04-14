@@ -32,7 +32,7 @@ class MulleClangProject < Formula
 #    `brew tap-new mulle-kybernetik/software`
 #    `cp mulle-clang-project.rb /usr/local/Homebrew/Library/Taps/mulle-kybernetik/homebrew-software/Formula/`
 #    `brew bottle mulle-kybernetik/software/mulle-clang-project`
-#    `mv ./mulle-clang--22.1.2.0.bigsur.bottle.tar.gz  ./mulle-clang-project-22.1.2.0.bigsur.bottle.tar.gz`
+#    `mv ./mulle-clang-project--22.1.2.0.sequoia.bottle.tar.gz  ./mulle-clang-project-22.1.2.0.sequoia.bottle.tar.gz`
 #
 #     scp -i ~/.ssh/id_rsa_hetzner_pw \
 #            ./mulle-clang-22.1.2.0.bigsur.bottle.tar.gz \
